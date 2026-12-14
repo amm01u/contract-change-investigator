@@ -1,0 +1,5 @@
+duckdb>=1.4,<2
+dbt-core>=1.11.10,<2
+dbt-duckdb>=1.11,<2
+dagster==1.13.33
+streamlit==1.68.0

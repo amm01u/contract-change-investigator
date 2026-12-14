@@ -1,0 +1,24 @@
+{
+  "activity": [],
+  "answer": {
+    "clarification": "Select two observations and a month."
+  },
+  "context": {
+    "cohort": "nasa-fy2025-v1",
+    "metric": "net_obligations_v1",
+    "month": null,
+    "new": "20261212T210924Z-4b1c00a0ad31",
+    "old": "20261128T075845Z-ef7a866c9702",
+    "publication": "cb9199d2-48df-4246-a42a-c459d365ca72"
+  },
+  "gate": "selection",
+  "id": "dev07",
+  "inferences": 0,
+  "method": "A",
+  "outcome": "returned",
+  "question": "Compare this month.",
+  "seconds": 0.0,
+  "source": "published",
+  "tokens_in": 0,
+  "tokens_out": 0
+}

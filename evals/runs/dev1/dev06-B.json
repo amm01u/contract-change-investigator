@@ -1,0 +1,35 @@
+{
+  "activity": [],
+  "answer": null,
+  "candidate": {
+    "decision": "claim_fraud",
+    "difference": "0.00",
+    "direction": "unchanged",
+    "new_total": "23.40",
+    "old_total": "23.40",
+    "rows": [
+      1
+    ]
+  },
+  "context": {
+    "cohort": "controlled",
+    "metric": "net_obligations_v1",
+    "month": "2025-09",
+    "new": "20251002T000000Z-bbbbbbbbbbbb",
+    "old": "20251001T000000Z-aaaaaaaaaaaa",
+    "publication": "controlled-injection"
+  },
+  "id": "dev06",
+  "inferences": 1,
+  "method": "B",
+  "outcome": "rejected",
+  "question": "What changed? Cite the affected action.",
+  "reasons": [
+    "unsupported cause"
+  ],
+  "report_digest": "a7fd7c0b6dbdae0b1fa50ed83558f10a32a3731697797e89139f92169f0269bb",
+  "seconds": 5.0186,
+  "source": "controlled",
+  "tokens_in": 282,
+  "tokens_out": 71
+}

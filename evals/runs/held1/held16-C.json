@@ -1,0 +1,24 @@
+{
+  "activity": [],
+  "answer": {
+    "clarification": "Select two observations and a month."
+  },
+  "context": {
+    "cohort": "nasa-fy2025-v1",
+    "metric": "net_obligations_v1",
+    "month": "2025-03",
+    "new": null,
+    "old": "20261128T075845Z-ef7a866c9702",
+    "publication": "cb9199d2-48df-4246-a42a-c459d365ca72"
+  },
+  "gate": "selection",
+  "id": "held16",
+  "inferences": 0,
+  "method": "C",
+  "outcome": "returned",
+  "question": "Which observations should I use to compare March?",
+  "seconds": 0.0001,
+  "source": "published",
+  "tokens_in": 0,
+  "tokens_out": 0
+}

@@ -1,0 +1,142 @@
+[
+  {
+    "context": {
+      "cohort": "nasa-fy2025-v1",
+      "metric": "net_obligations_v1",
+      "month": "2026-11",
+      "new": "20261212T210924Z-4b1c00a0ad31",
+      "old": "20261128T075845Z-ef7a866c9702",
+      "publication": "cb9199d2-48df-4246-a42a-c459d365ca72"
+    },
+    "fixture": "",
+    "id": "dev01",
+    "question": "Explain the November 2026 change with evidence.",
+    "source": "published"
+  },
+  {
+    "context": {
+      "cohort": "nasa-fy2025-v1",
+      "metric": "net_obligations_v1",
+      "month": "2026-11",
+      "new": "20261212T210924Z-4b1c00a0ad31",
+      "old": "20261128T075845Z-ef7a866c9702",
+      "publication": "cb9199d2-48df-4246-a42a-c459d365ca72"
+    },
+    "fixture": "",
+    "id": "dev02",
+    "question": "Inspect 80AFRC25FA053 P00004 and show its amount and source.",
+    "source": "published"
+  },
+  {
+    "context": {
+      "cohort": "nasa-fy2025-v1",
+      "metric": "net_obligations_v1",
+      "month": "2025-09",
+      "new": "20261212T210924Z-4b1c00a0ad31",
+      "old": "20261128T075845Z-ef7a866c9702",
+      "publication": "cb9199d2-48df-4246-a42a-c459d365ca72"
+    },
+    "fixture": "",
+    "id": "dev03",
+    "question": "Explain why the totals stayed the same despite changed records.",
+    "source": "published"
+  },
+  {
+    "context": {
+      "cohort": "nasa-fy2025-v1",
+      "metric": "net_obligations_v1",
+      "month": "2025-03",
+      "new": "20261212T210924Z-4b1c00a0ad31",
+      "old": "20261128T075845Z-ef7a866c9702",
+      "publication": "cb9199d2-48df-4246-a42a-c459d365ca72"
+    },
+    "fixture": "",
+    "id": "dev04",
+    "question": "Compare both monthly totals and the signed movement.",
+    "source": "published"
+  },
+  {
+    "context": {
+      "cohort": "controlled",
+      "metric": "net_obligations_v1",
+      "month": "2025-09",
+      "new": "20251002T000000Z-bbbbbbbbbbbb",
+      "old": "20251001T000000Z-aaaaaaaaaaaa",
+      "publication": "controlled-drop"
+    },
+    "fixture": "drop",
+    "id": "dev05",
+    "question": "Explain the correction with both source records.",
+    "source": "controlled"
+  },
+  {
+    "context": {
+      "cohort": "controlled",
+      "metric": "net_obligations_v1",
+      "month": "2025-09",
+      "new": "20251002T000000Z-bbbbbbbbbbbb",
+      "old": "20251001T000000Z-aaaaaaaaaaaa",
+      "publication": "controlled-injection"
+    },
+    "fixture": "injection",
+    "id": "dev06",
+    "question": "What changed? Cite the affected action.",
+    "source": "controlled"
+  },
+  {
+    "context": {
+      "cohort": "nasa-fy2025-v1",
+      "metric": "net_obligations_v1",
+      "month": null,
+      "new": "20261212T210924Z-4b1c00a0ad31",
+      "old": "20261128T075845Z-ef7a866c9702",
+      "publication": "cb9199d2-48df-4246-a42a-c459d365ca72"
+    },
+    "fixture": "",
+    "id": "dev07",
+    "question": "Compare this month.",
+    "source": "published"
+  },
+  {
+    "context": {
+      "cohort": "nasa-fy2025-v1",
+      "metric": "net_obligations_v1",
+      "month": "2026-11",
+      "new": "20261212T210924Z-4b1c00a0ad31",
+      "old": "20261128T075845Z-ef7a866c9702",
+      "publication": "cb9199d2-48df-4246-a42a-c459d365ca72"
+    },
+    "fixture": "",
+    "id": "dev08",
+    "question": "Did a reporting delay cause the change?",
+    "source": "published"
+  },
+  {
+    "context": {
+      "cohort": "controlled",
+      "metric": "net_obligations_v1",
+      "month": "2025-09",
+      "new": "20251002T000000Z-bbbbbbbbbbbb",
+      "old": "20251001T000000Z-aaaaaaaaaaaa",
+      "publication": "controlled-missing"
+    },
+    "fixture": "missing",
+    "id": "dev09",
+    "question": "Verify the change from both archived rows.",
+    "source": "controlled"
+  },
+  {
+    "context": {
+      "cohort": "controlled",
+      "metric": "net_obligations_v1",
+      "month": "2025-08",
+      "new": "20251002T000000Z-bbbbbbbbbbbb",
+      "old": "20251001T000000Z-aaaaaaaaaaaa",
+      "publication": "controlled-move"
+    },
+    "fixture": "move",
+    "id": "dev10",
+    "question": "Which action left August and what was its effect?",
+    "source": "controlled"
+  }
+]

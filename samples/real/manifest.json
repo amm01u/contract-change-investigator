@@ -1,0 +1,11 @@
+{
+  "kind": "USAspending historical extract",
+  "parent_cohort": "nasa-fy2025-v1",
+  "parent_cohort_sha256": "3ba93ee8006497d90d0c52e838cfcb473aa75e39375c04cbaade98505a455f5f",
+  "month": "2026-11",
+  "metric": "net_obligations_v1",
+  "files": {
+    "baseline.json": "46750249397e731a604c0c11d3a2a3792c6891881355e56dcda45e79f74a19a7",
+    "later.json": "519c8cc93df81ab5e0341215c21a9fe32ce1756daf528532881fda98d7c22cc3"
+  }
+}

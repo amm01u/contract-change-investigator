@@ -1,0 +1,168 @@
+{
+  "activity": [
+    {
+      "arguments": {},
+      "milliseconds": 20.86,
+      "result_id": "9fb4cd13ffdb61e8d020dde5dc486ca3aa97a33a6d90ef01a6b81f998a317145",
+      "tool": "compare_metric"
+    },
+    {
+      "arguments": {
+        "limit": 5
+      },
+      "milliseconds": 21.33,
+      "result_id": "b162f87d803a46d54568a9cf9aad84ee249748bf7db8821864e563ae05749c2f",
+      "tool": "get_changed_records"
+    },
+    {
+      "arguments": {
+        "contract": "EXAMPLE",
+        "limit": 5,
+        "modification": "M1",
+        "observation": "new"
+      },
+      "milliseconds": 16.92,
+      "result_id": "5c940940214f1bef54b61a91537b9ef14bcc7d9eb4199b8dee87a62106d6baef",
+      "tool": "get_contract_history"
+    }
+  ],
+  "answer": {
+    "changes": {
+      "aggregate_usd": "-123.45",
+      "full_count": 1,
+      "records": [
+        {
+          "award_id": "EXAMPLE",
+          "contract": "EXAMPLE",
+          "contribution": "-123.45",
+          "flags": [
+            "date_changed"
+          ],
+          "new": {
+            "amount": "123.45",
+            "date": "2025-09-01",
+            "evidence": {
+              "id": "20251002T000000Z-bbbbbbbbbbbb/EXAMPLE/EX_TX",
+              "observed_at": "2025-10-02T00:00:00+00:00",
+              "row": 1,
+              "sha256": "b6051cddc47b897f278a5f5f05b916eb6484624deebfee5f3678dc81f3f09807",
+              "source": "data/raw/nasa_cohort/20251002T000000Z-bbbbbbbbbbbb/test.json"
+            },
+            "modification": "M1"
+          },
+          "new_contribution": "0.00",
+          "old": {
+            "amount": "123.45",
+            "date": "2025-08-31",
+            "evidence": {
+              "id": "20251001T000000Z-aaaaaaaaaaaa/EXAMPLE/EX_TX",
+              "observed_at": "2025-10-01T00:00:00+00:00",
+              "row": 1,
+              "sha256": "d103afd3351012faee82e80434b8e7eb6987caf747fac979dc4721e50b373b05",
+              "source": "data/raw/nasa_cohort/20251001T000000Z-aaaaaaaaaaaa/test.json"
+            },
+            "modification": "M1"
+          },
+          "old_contribution": "123.45",
+          "transaction_id": "EX_TX"
+        }
+      ],
+      "remainder_count": 0,
+      "remainder_usd": "0.00",
+      "truncated": false
+    },
+    "evidence_ids": [
+      "20251001T000000Z-aaaaaaaaaaaa/EXAMPLE/EX_TX",
+      "20251002T000000Z-bbbbbbbbbbbb/EXAMPLE/EX_TX"
+    ],
+    "explanation": "The sole changed action was EXAMPLE, modification M1, dated 2025-09-01. Its signed contribution was -123.45 USD.",
+    "filters": {
+      "cohort": "controlled",
+      "metric": "net_obligations_v1",
+      "month": "2025-08",
+      "new_run": "20251002T000000Z-bbbbbbbbbbbb",
+      "old_run": "20251001T000000Z-aaaaaaaaaaaa",
+      "publication": "synthetic"
+    },
+    "history": {
+      "aggregate_usd": "123.45",
+      "contract": "EXAMPLE",
+      "full_count": 1,
+      "modification": "M1",
+      "period": "lifetime",
+      "records": [
+        {
+          "amount": "123.45",
+          "date": "2025-09-01",
+          "evidence": {
+            "id": "20251002T000000Z-bbbbbbbbbbbb/EXAMPLE/EX_TX",
+            "observed_at": "2025-10-02T00:00:00+00:00",
+            "row": 1,
+            "sha256": "b6051cddc47b897f278a5f5f05b916eb6484624deebfee5f3678dc81f3f09807",
+            "source": "data/raw/nasa_cohort/20251002T000000Z-bbbbbbbbbbbb/test.json"
+          },
+          "modification": "M1",
+          "transaction_id": "EX_TX"
+        }
+      ],
+      "remainder_count": 0,
+      "remainder_usd": "0.00",
+      "run_id": "20251002T000000Z-bbbbbbbbbbbb",
+      "truncated": false
+    },
+    "observations": {
+      "20251001T000000Z-aaaaaaaaaaaa": {
+        "collection_ended_at": "2025-10-01T00:00:00+00:00",
+        "collection_started_at": "2025-10-01T00:00:00+00:00",
+        "contracts": 1,
+        "manifest_sha256": "20251001T000000Z-aaaaaaaaaaaa",
+        "response_window_ended_at": "2025-10-01T00:00:00+00:00",
+        "response_window_started_at": "2025-10-01T00:00:00+00:00",
+        "transactions": 1,
+        "warnings": 0
+      },
+      "20251002T000000Z-bbbbbbbbbbbb": {
+        "collection_ended_at": "2025-10-02T00:00:00+00:00",
+        "collection_started_at": "2025-10-02T00:00:00+00:00",
+        "contracts": 1,
+        "manifest_sha256": "20251002T000000Z-bbbbbbbbbbbb",
+        "response_window_ended_at": "2025-10-02T00:00:00+00:00",
+        "response_window_started_at": "2025-10-02T00:00:00+00:00",
+        "transactions": 1,
+        "warnings": 0
+      }
+    },
+    "resolved_question": "How did net commitments change in 2025-08 for the selected contracts? Inspect EXAMPLE M1.",
+    "status": "verified",
+    "summary": {
+      "difference": "-123.45",
+      "explained": "-123.45",
+      "month": "2025-08",
+      "new_records": 0,
+      "new_run": "20251002T000000Z-bbbbbbbbbbbb",
+      "new_total": "0.00",
+      "old_records": 1,
+      "old_run": "20251001T000000Z-aaaaaaaaaaaa",
+      "old_total": "123.45",
+      "residual": "0.00"
+    },
+    "unresolved": []
+  },
+  "context": {
+    "cohort": "controlled",
+    "metric": "net_obligations_v1",
+    "month": "2025-08",
+    "new": "20251002T000000Z-bbbbbbbbbbbb",
+    "old": "20251001T000000Z-aaaaaaaaaaaa",
+    "publication": "controlled-move"
+  },
+  "id": "dev10",
+  "inferences": 4,
+  "method": "C",
+  "outcome": "returned",
+  "question": "Which action left August and what was its effect?",
+  "seconds": 7.2331,
+  "source": "controlled",
+  "tokens_in": 2492,
+  "tokens_out": 48
+}

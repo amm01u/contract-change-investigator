@@ -1,0 +1,130 @@
+{
+  "activity": [],
+  "answer": {
+    "changes": {
+      "aggregate_usd": "0.00",
+      "comparison_id": "776f99f9daf2a3c46e1dce2f189ec084802bcf45bf7456c3f34c7f46ce9ea8ba",
+      "complete": true,
+      "filters": {
+        "cohort": "nasa-fy2025-v1",
+        "metric": "net_obligations_v1",
+        "month": "2026-06",
+        "new_run": "20261212T210924Z-4b1c00a0ad31",
+        "old_run": "20261128T075845Z-ef7a866c9702",
+        "publication": "cb9199d2-48df-4246-a42a-c459d365ca72"
+      },
+      "full_count": 1,
+      "observations": {
+        "20261128T075845Z-ef7a866c9702": {
+          "collection_ended_at": "2026-12-01T21:21:10.811912+00:00",
+          "collection_started_at": "2026-11-28T07:58:45.744440+00:00",
+          "contracts": 200,
+          "manifest_sha256": "4c2b75562e031cfdca469bda70aad390ad52f6723c44c823f12c741aea8c4595",
+          "response_window_ended_at": "2026-12-01T21:21:10.759634+00:00",
+          "response_window_started_at": "2026-12-01T21:10:12.268209+00:00",
+          "transactions": 988,
+          "warnings": 0
+        },
+        "20261212T210924Z-4b1c00a0ad31": {
+          "collection_ended_at": "2026-12-12T21:26:59.401382+00:00",
+          "collection_started_at": "2026-12-12T21:09:24.347072+00:00",
+          "contracts": 200,
+          "manifest_sha256": "a41cba62696285419fcd1e26b76f0bd9fd6fb620ab93ecd31b05554fa5ecc55a",
+          "response_window_ended_at": "2026-12-12T21:26:59.355859+00:00",
+          "response_window_started_at": "2026-12-12T21:12:49.312175+00:00",
+          "transactions": 999,
+          "warnings": 0
+        }
+      },
+      "records": [
+        {
+          "award_id": "CONT_AWD_80AFRC25FA037_8000_FA930120D0004_9700",
+          "contract": "80AFRC25FA037",
+          "contribution": "0.00",
+          "flags": [
+            "metadata_changed"
+          ],
+          "new": {
+            "amount": "0.00",
+            "date": "2026-06-16",
+            "evidence": {
+              "id": "20261212T210924Z-4b1c00a0ad31/CONT_AWD_80AFRC25FA037_8000_FA930120D0004_9700/CONT_TX_8000_9700_80AFRC25FA037_P00003_FA930120D0004_0",
+              "observed_at": "2026-12-12T21:14:54.566976+00:00",
+              "row": 4,
+              "sha256": "ae3adcac522cf1c6efc81a24c597706187d2db412dd5591dcf2407933d332640",
+              "source": "data/raw/nasa_cohort/20261212T210924Z-4b1c00a0ad31/session-002/requests/collection-001/awards/CONT_AWD_80AFRC25FA037_8000_FA930120D0004_9700/history-1/page-0001-attempt-1.json"
+            },
+            "modification": "P00003"
+          },
+          "new_contribution": "0.00",
+          "old": {
+            "amount": "0.00",
+            "date": "2026-06-16",
+            "evidence": {
+              "id": "20261128T075845Z-ef7a866c9702/CONT_AWD_80AFRC25FA037_8000_FA930120D0004_9700/CONT_TX_8000_9700_80AFRC25FA037_P00003_FA930120D0004_0",
+              "observed_at": "2026-12-01T21:12:41.146083+00:00",
+              "row": 4,
+              "sha256": "6cea27e5d03058f15a2ce597659f48896fedf698957e511f031b063302f3335c",
+              "source": "data/raw/nasa_cohort/20261128T075845Z-ef7a866c9702/session-003/requests/collection-001/awards/CONT_AWD_80AFRC25FA037_8000_FA930120D0004_9700/history-1/page-0001-attempt-1.json"
+            },
+            "modification": "P00003"
+          },
+          "old_contribution": "0.00",
+          "transaction_id": "CONT_TX_8000_9700_80AFRC25FA037_P00003_FA930120D0004_0"
+        }
+      ],
+      "remainder_count": 0,
+      "remainder_usd": "0.00",
+      "summary": {
+        "difference": "0.00",
+        "explained": "0.00",
+        "month": "2026-06",
+        "new_records": 42,
+        "new_run": "20261212T210924Z-4b1c00a0ad31",
+        "new_total": "5550184.84",
+        "old_records": 42,
+        "old_run": "20261128T075845Z-ef7a866c9702",
+        "old_total": "5550184.84",
+        "residual": "0.00"
+      },
+      "truncated": false
+    },
+    "decision": "answer",
+    "evidence_ids": [
+      "20261128T075845Z-ef7a866c9702/CONT_AWD_80AFRC25FA037_8000_FA930120D0004_9700/CONT_TX_8000_9700_80AFRC25FA037_P00003_FA930120D0004_0",
+      "20261212T210924Z-4b1c00a0ad31/CONT_AWD_80AFRC25FA037_8000_FA930120D0004_9700/CONT_TX_8000_9700_80AFRC25FA037_P00003_FA930120D0004_0"
+    ],
+    "status": "verified",
+    "summary": {
+      "difference": "0.00",
+      "explained": "0.00",
+      "month": "2026-06",
+      "new_records": 42,
+      "new_run": "20261212T210924Z-4b1c00a0ad31",
+      "new_total": "5550184.84",
+      "old_records": 42,
+      "old_run": "20261128T075845Z-ef7a866c9702",
+      "old_total": "5550184.84",
+      "residual": "0.00"
+    },
+    "unresolved": []
+  },
+  "context": {
+    "cohort": "nasa-fy2025-v1",
+    "metric": "net_obligations_v1",
+    "month": "2026-06",
+    "new": "20261212T210924Z-4b1c00a0ad31",
+    "old": "20261128T075845Z-ef7a866c9702",
+    "publication": "cb9199d2-48df-4246-a42a-c459d365ca72"
+  },
+  "id": "held07",
+  "inferences": 0,
+  "method": "A",
+  "outcome": "returned",
+  "question": "Drill into 80AFRC25FA037 P00003. Show its amount and evidence.",
+  "report_digest": "4ea0329aa0c4dd1cf18f25c66d056f488bffa86ccdd6e06d8e2088366ff64026",
+  "seconds": 0.0228,
+  "source": "published",
+  "tokens_in": 0,
+  "tokens_out": 0
+}

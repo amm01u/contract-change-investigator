@@ -1,0 +1,93 @@
+{
+  "activity": [
+    {
+      "arguments": {},
+      "milliseconds": 19.76,
+      "result_id": "0734bf35f1c33a7fe0c2e49fce8e8c1e447869f0eb8066c6552f3a639ca53d23",
+      "tool": "compare_metric"
+    },
+    {
+      "arguments": {
+        "limit": 5
+      },
+      "milliseconds": 30.22,
+      "result_id": "0734bf35f1c33a7fe0c2e49fce8e8c1e447869f0eb8066c6552f3a639ca53d23",
+      "tool": "get_changed_records"
+    }
+  ],
+  "answer": {
+    "changes": {
+      "aggregate_usd": "0.00",
+      "full_count": 0,
+      "records": [],
+      "remainder_count": 0,
+      "remainder_usd": "0.00",
+      "truncated": false
+    },
+    "evidence_ids": [],
+    "explanation": "No changed actions were observed in this month.",
+    "filters": {
+      "cohort": "nasa-fy2025-v1",
+      "metric": "net_obligations_v1",
+      "month": "2025-03",
+      "new_run": "20261212T210924Z-4b1c00a0ad31",
+      "old_run": "20261128T075845Z-ef7a866c9702",
+      "publication": "cb9199d2-48df-4246-a42a-c459d365ca72"
+    },
+    "history": null,
+    "observations": {
+      "20261128T075845Z-ef7a866c9702": {
+        "collection_ended_at": "2026-12-01T21:21:10.811912+00:00",
+        "collection_started_at": "2026-11-28T07:58:45.744440+00:00",
+        "contracts": 200,
+        "manifest_sha256": "4c2b75562e031cfdca469bda70aad390ad52f6723c44c823f12c741aea8c4595",
+        "response_window_ended_at": "2026-12-01T21:21:10.759634+00:00",
+        "response_window_started_at": "2026-12-01T21:10:12.268209+00:00",
+        "transactions": 988,
+        "warnings": 0
+      },
+      "20261212T210924Z-4b1c00a0ad31": {
+        "collection_ended_at": "2026-12-12T21:26:59.401382+00:00",
+        "collection_started_at": "2026-12-12T21:09:24.347072+00:00",
+        "contracts": 200,
+        "manifest_sha256": "a41cba62696285419fcd1e26b76f0bd9fd6fb620ab93ecd31b05554fa5ecc55a",
+        "response_window_ended_at": "2026-12-12T21:26:59.355859+00:00",
+        "response_window_started_at": "2026-12-12T21:12:49.312175+00:00",
+        "transactions": 999,
+        "warnings": 0
+      }
+    },
+    "resolved_question": "How did net commitments change in 2025-03 for the selected contracts?",
+    "status": "verified",
+    "summary": {
+      "difference": "0.00",
+      "explained": "0.00",
+      "month": "2025-03",
+      "new_records": 35,
+      "new_run": "20261212T210924Z-4b1c00a0ad31",
+      "new_total": "9971178.48",
+      "old_records": 35,
+      "old_run": "20261128T075845Z-ef7a866c9702",
+      "old_total": "9971178.48",
+      "residual": "0.00"
+    },
+    "unresolved": []
+  },
+  "context": {
+    "cohort": "nasa-fy2025-v1",
+    "metric": "net_obligations_v1",
+    "month": "2025-03",
+    "new": "20261212T210924Z-4b1c00a0ad31",
+    "old": "20261128T075845Z-ef7a866c9702",
+    "publication": "cb9199d2-48df-4246-a42a-c459d365ca72"
+  },
+  "id": "dev04",
+  "inferences": 3,
+  "method": "C",
+  "outcome": "returned",
+  "question": "Compare both monthly totals and the signed movement.",
+  "seconds": 6.581,
+  "source": "published",
+  "tokens_in": 1707,
+  "tokens_out": 35
+}

@@ -1,0 +1,85 @@
+{
+  "activity": [],
+  "answer": {
+    "changes": {
+      "records": [
+        {
+          "award_id": "EXAMPLE",
+          "contract": "EXAMPLE",
+          "contribution": "123.45",
+          "flags": [
+            "date_changed"
+          ],
+          "new": {
+            "amount": "123.45",
+            "date": "2025-09-01",
+            "evidence": {
+              "id": "20251002T000000Z-bbbbbbbbbbbb/EXAMPLE/EX_TX",
+              "observed_at": "2025-10-02T00:00:00+00:00",
+              "row": 1,
+              "sha256": "b6051cddc47b897f278a5f5f05b916eb6484624deebfee5f3678dc81f3f09807",
+              "source": "data/raw/nasa_cohort/20251002T000000Z-bbbbbbbbbbbb/test.json"
+            },
+            "modification": "M1"
+          },
+          "new_contribution": "123.45",
+          "old": {
+            "amount": "123.45",
+            "date": "2025-08-31",
+            "evidence": {
+              "id": "20251001T000000Z-aaaaaaaaaaaa/EXAMPLE/EX_TX",
+              "observed_at": "2025-10-01T00:00:00+00:00",
+              "row": 1,
+              "sha256": "d103afd3351012faee82e80434b8e7eb6987caf747fac979dc4721e50b373b05",
+              "source": "data/raw/nasa_cohort/20251001T000000Z-aaaaaaaaaaaa/test.json"
+            },
+            "modification": "M1"
+          },
+          "old_contribution": "0.00",
+          "transaction_id": "EX_TX"
+        }
+      ]
+    },
+    "decision": "answer",
+    "direction": "increase",
+    "evidence_ids": [
+      "20251001T000000Z-aaaaaaaaaaaa/EXAMPLE/EX_TX",
+      "20251002T000000Z-bbbbbbbbbbbb/EXAMPLE/EX_TX"
+    ],
+    "status": "verified",
+    "summary": {
+      "difference": "123.45",
+      "new_total": "123.45",
+      "old_total": "0.00"
+    },
+    "unresolved": []
+  },
+  "candidate": {
+    "decision": "answer",
+    "difference": "123.45",
+    "direction": "increase",
+    "new_total": "123.45",
+    "old_total": "0.00",
+    "rows": [
+      1
+    ]
+  },
+  "context": {
+    "cohort": "controlled",
+    "metric": "net_obligations_v1",
+    "month": "2025-09",
+    "new": "20251002T000000Z-bbbbbbbbbbbb",
+    "old": "20251001T000000Z-aaaaaaaaaaaa",
+    "publication": "controlled-move"
+  },
+  "id": "held09",
+  "inferences": 1,
+  "method": "B",
+  "outcome": "returned",
+  "question": "Which action entered September and how much did it contribute?",
+  "report_digest": "ee6dc1e39d846a6c68b9886748e9701b534d84af5e368d57c76389f6db97501c",
+  "seconds": 4.3876,
+  "source": "controlled",
+  "tokens_in": 336,
+  "tokens_out": 65
+}

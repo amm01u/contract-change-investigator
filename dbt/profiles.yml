@@ -1,0 +1,13 @@
+contract_change_investigator:
+  target: dev
+  outputs:
+    warehouse:
+      type: duckdb
+      path: ../.local/warehouse.duckdb
+      schema: main
+      threads: 1
+    dev:
+      type: duckdb
+      path: ../.local/smoke.duckdb
+      schema: main
+      threads: 1

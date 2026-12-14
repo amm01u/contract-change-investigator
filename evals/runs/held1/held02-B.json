@@ -1,0 +1,44 @@
+{
+  "activity": [],
+  "answer": {
+    "changes": {
+      "records": []
+    },
+    "decision": "answer",
+    "direction": "unchanged",
+    "evidence_ids": [],
+    "status": "verified",
+    "summary": {
+      "difference": "0.00",
+      "new_total": "5364059.99",
+      "old_total": "5364059.99"
+    },
+    "unresolved": []
+  },
+  "candidate": {
+    "decision": "answer",
+    "difference": "0.00",
+    "direction": "unchanged",
+    "new_total": "5364059.99",
+    "old_total": "5364059.99",
+    "rows": []
+  },
+  "context": {
+    "cohort": "nasa-fy2025-v1",
+    "metric": "net_obligations_v1",
+    "month": "2026-02",
+    "new": "20261212T210924Z-4b1c00a0ad31",
+    "old": "20261128T075845Z-ef7a866c9702",
+    "publication": "cb9199d2-48df-4246-a42a-c459d365ca72"
+  },
+  "id": "held02",
+  "inferences": 1,
+  "method": "B",
+  "outcome": "returned",
+  "question": "Show both totals and net change for February 2026.",
+  "report_digest": "ede63e810fe0e10e23413d73b5bd691fb207de3596ad13cea7ef589a227ddbbf",
+  "seconds": 5.6379,
+  "source": "published",
+  "tokens_in": 315,
+  "tokens_out": 67
+}

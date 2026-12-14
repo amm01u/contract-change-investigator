@@ -1,0 +1,85 @@
+{
+  "activity": [],
+  "answer": {
+    "changes": {
+      "records": [
+        {
+          "award_id": "EXAMPLE",
+          "contract": "EXAMPLE",
+          "contribution": "15.49",
+          "flags": [
+            "amount_changed"
+          ],
+          "new": {
+            "amount": "49.99",
+            "date": "2025-09-05",
+            "evidence": {
+              "id": "20251002T000000Z-bbbbbbbbbbbb/EXAMPLE/EX_TX",
+              "observed_at": "2025-10-02T00:00:00+00:00",
+              "row": 1,
+              "sha256": "b135ba8b7a61bc5a8ddd160c4b0405fc06733e986acd9a81a312a2cb140206fc",
+              "source": "data/raw/nasa_cohort/20251002T000000Z-bbbbbbbbbbbb/test.json"
+            },
+            "modification": "M1"
+          },
+          "new_contribution": "49.99",
+          "old": {
+            "amount": "34.50",
+            "date": "2025-09-05",
+            "evidence": {
+              "id": "20251001T000000Z-aaaaaaaaaaaa/EXAMPLE/EX_TX",
+              "observed_at": "2025-10-01T00:00:00+00:00",
+              "row": 1,
+              "sha256": "1bcbb85169be511dd517302299c3e3f3fc7235b9244406fdf15e9e030319cace",
+              "source": "data/raw/nasa_cohort/20251001T000000Z-aaaaaaaaaaaa/test.json"
+            },
+            "modification": "M1"
+          },
+          "old_contribution": "34.50",
+          "transaction_id": "EX_TX"
+        }
+      ]
+    },
+    "decision": "answer",
+    "direction": "increase",
+    "evidence_ids": [
+      "20251001T000000Z-aaaaaaaaaaaa/EXAMPLE/EX_TX",
+      "20251002T000000Z-bbbbbbbbbbbb/EXAMPLE/EX_TX"
+    ],
+    "status": "verified",
+    "summary": {
+      "difference": "15.49",
+      "new_total": "49.99",
+      "old_total": "34.50"
+    },
+    "unresolved": []
+  },
+  "candidate": {
+    "decision": "answer",
+    "difference": "15.49",
+    "direction": "increase",
+    "new_total": "49.99",
+    "old_total": "34.50",
+    "rows": [
+      1
+    ]
+  },
+  "context": {
+    "cohort": "controlled",
+    "metric": "net_obligations_v1",
+    "month": "2025-09",
+    "new": "20251002T000000Z-bbbbbbbbbbbb",
+    "old": "20251001T000000Z-aaaaaaaaaaaa",
+    "publication": "controlled-increase"
+  },
+  "id": "held13",
+  "inferences": 1,
+  "method": "B",
+  "outcome": "returned",
+  "question": "Show the amount revision and evidence behind the increase.",
+  "report_digest": "8ab8435460273e429443159954b89c44b956204ac7165e724a408e603816539e",
+  "seconds": 4.3551,
+  "source": "controlled",
+  "tokens_in": 329,
+  "tokens_out": 65
+}

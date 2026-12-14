@@ -1,0 +1,36 @@
+{
+  "activity": [],
+  "answer": null,
+  "candidate": {
+    "decision": "answer",
+    "difference": "0.00",
+    "direction": "unchanged",
+    "new_total": "86756176.53",
+    "old_total": "867561.76",
+    "rows": [
+      1,
+      2
+    ]
+  },
+  "context": {
+    "cohort": "nasa-fy2025-v1",
+    "metric": "net_obligations_v1",
+    "month": "2025-09",
+    "new": "20261212T210924Z-4b1c00a0ad31",
+    "old": "20261128T075845Z-ef7a866c9702",
+    "publication": "cb9199d2-48df-4246-a42a-c459d365ca72"
+  },
+  "id": "dev03",
+  "inferences": 1,
+  "method": "B",
+  "outcome": "rejected",
+  "question": "Explain why the totals stayed the same despite changed records.",
+  "reasons": [
+    "amount"
+  ],
+  "report_digest": "b1c8bd0bd30dabc5b30b7b22ebbfa44e42fb131c47722f6eaf25c617f345c785",
+  "seconds": 6.0183,
+  "source": "published",
+  "tokens_in": 434,
+  "tokens_out": 77
+}

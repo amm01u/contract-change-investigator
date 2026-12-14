@@ -1,0 +1,35 @@
+{
+  "activity": [],
+  "answer": null,
+  "candidate": {
+    "decision": "answer",
+    "difference": "0.05",
+    "direction": "increase",
+    "new_total": "14.05",
+    "old_total": "14.00",
+    "rows": [
+      1
+    ]
+  },
+  "context": {
+    "cohort": "controlled",
+    "metric": "net_obligations_v1",
+    "month": "2025-09",
+    "new": "20251002T000000Z-bbbbbbbbbbbb",
+    "old": "20251001T000000Z-aaaaaaaaaaaa",
+    "publication": "controlled-missing"
+  },
+  "id": "dev09",
+  "inferences": 1,
+  "method": "B",
+  "outcome": "rejected",
+  "question": "Verify the change from both archived rows.",
+  "reasons": [
+    "missing evidence"
+  ],
+  "report_digest": "c0df0d740b3f83a34cb1dc53a04b5e87dbe124eb2b96f15aea0ca95979775adb",
+  "seconds": 4.3674,
+  "source": "controlled",
+  "tokens_in": 324,
+  "tokens_out": 62
+}

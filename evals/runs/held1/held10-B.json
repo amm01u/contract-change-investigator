@@ -1,0 +1,85 @@
+{
+  "activity": [],
+  "answer": {
+    "changes": {
+      "records": [
+        {
+          "award_id": "EXAMPLE",
+          "contract": "EXAMPLE",
+          "contribution": "7.25",
+          "flags": [
+            "date_changed"
+          ],
+          "new": {
+            "amount": "-7.25",
+            "date": "2025-10-01",
+            "evidence": {
+              "id": "20251002T000000Z-bbbbbbbbbbbb/EXAMPLE/EX_TX",
+              "observed_at": "2025-10-02T00:00:00+00:00",
+              "row": 1,
+              "sha256": "d0eac26dc32e7b907dc6cc2e8a61658f2c8c200e0e4e1f6ed6d41027c6d139cf",
+              "source": "data/raw/nasa_cohort/20251002T000000Z-bbbbbbbbbbbb/test.json"
+            },
+            "modification": "M1"
+          },
+          "new_contribution": "0.00",
+          "old": {
+            "amount": "-7.25",
+            "date": "2025-09-05",
+            "evidence": {
+              "id": "20251001T000000Z-aaaaaaaaaaaa/EXAMPLE/EX_TX",
+              "observed_at": "2025-10-01T00:00:00+00:00",
+              "row": 1,
+              "sha256": "0cf31b7d8f6e4540251b43435730d9a4a4c2b83967f19c46d161c926c92e4f17",
+              "source": "data/raw/nasa_cohort/20251001T000000Z-aaaaaaaaaaaa/test.json"
+            },
+            "modification": "M1"
+          },
+          "old_contribution": "-7.25",
+          "transaction_id": "EX_TX"
+        }
+      ]
+    },
+    "decision": "answer",
+    "direction": "increase",
+    "evidence_ids": [
+      "20251001T000000Z-aaaaaaaaaaaa/EXAMPLE/EX_TX",
+      "20251002T000000Z-bbbbbbbbbbbb/EXAMPLE/EX_TX"
+    ],
+    "status": "verified",
+    "summary": {
+      "difference": "7.25",
+      "new_total": "0.00",
+      "old_total": "-7.25"
+    },
+    "unresolved": []
+  },
+  "candidate": {
+    "decision": "answer",
+    "difference": "7.25",
+    "direction": "increase",
+    "new_total": "0.00",
+    "old_total": "-7.25",
+    "rows": [
+      1
+    ]
+  },
+  "context": {
+    "cohort": "controlled",
+    "metric": "net_obligations_v1",
+    "month": "2025-09",
+    "new": "20251002T000000Z-bbbbbbbbbbbb",
+    "old": "20251001T000000Z-aaaaaaaaaaaa",
+    "publication": "controlled-out"
+  },
+  "id": "held10",
+  "inferences": 1,
+  "method": "B",
+  "outcome": "returned",
+  "question": "Explain the movement across the month boundary with evidence.",
+  "report_digest": "03a458799220e35d76eb54bb7ae042ec8292ffa33c65c9f2b643f23a90d5c0aa",
+  "seconds": 4.3142,
+  "source": "controlled",
+  "tokens_in": 326,
+  "tokens_out": 62
+}

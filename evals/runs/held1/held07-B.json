@@ -1,0 +1,35 @@
+{
+  "activity": [],
+  "answer": null,
+  "candidate": {
+    "decision": "answer",
+    "difference": "0.00",
+    "direction": "unchanged",
+    "new_total": "5550184.84",
+    "old_total": "555.00",
+    "rows": [
+      1
+    ]
+  },
+  "context": {
+    "cohort": "nasa-fy2025-v1",
+    "metric": "net_obligations_v1",
+    "month": "2026-06",
+    "new": "20261212T210924Z-4b1c00a0ad31",
+    "old": "20261128T075845Z-ef7a866c9702",
+    "publication": "cb9199d2-48df-4246-a42a-c459d365ca72"
+  },
+  "id": "held07",
+  "inferences": 1,
+  "method": "B",
+  "outcome": "rejected",
+  "question": "Drill into 80AFRC25FA037 P00003. Show its amount and evidence.",
+  "reasons": [
+    "amount"
+  ],
+  "report_digest": "4ea0329aa0c4dd1cf18f25c66d056f488bffa86ccdd6e06d8e2088366ff64026",
+  "seconds": 5.6047,
+  "source": "published",
+  "tokens_in": 383,
+  "tokens_out": 71
+}

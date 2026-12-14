@@ -1,0 +1,85 @@
+{
+  "activity": [],
+  "answer": {
+    "changes": {
+      "records": [
+        {
+          "award_id": "EXAMPLE",
+          "contract": "EXAMPLE",
+          "contribution": "-123.45",
+          "flags": [
+            "date_changed"
+          ],
+          "new": {
+            "amount": "123.45",
+            "date": "2025-09-01",
+            "evidence": {
+              "id": "20251002T000000Z-bbbbbbbbbbbb/EXAMPLE/EX_TX",
+              "observed_at": "2025-10-02T00:00:00+00:00",
+              "row": 1,
+              "sha256": "b6051cddc47b897f278a5f5f05b916eb6484624deebfee5f3678dc81f3f09807",
+              "source": "data/raw/nasa_cohort/20251002T000000Z-bbbbbbbbbbbb/test.json"
+            },
+            "modification": "M1"
+          },
+          "new_contribution": "0.00",
+          "old": {
+            "amount": "123.45",
+            "date": "2025-08-31",
+            "evidence": {
+              "id": "20251001T000000Z-aaaaaaaaaaaa/EXAMPLE/EX_TX",
+              "observed_at": "2025-10-01T00:00:00+00:00",
+              "row": 1,
+              "sha256": "d103afd3351012faee82e80434b8e7eb6987caf747fac979dc4721e50b373b05",
+              "source": "data/raw/nasa_cohort/20251001T000000Z-aaaaaaaaaaaa/test.json"
+            },
+            "modification": "M1"
+          },
+          "old_contribution": "123.45",
+          "transaction_id": "EX_TX"
+        }
+      ]
+    },
+    "decision": "answer",
+    "direction": "decrease",
+    "evidence_ids": [
+      "20251001T000000Z-aaaaaaaaaaaa/EXAMPLE/EX_TX",
+      "20251002T000000Z-bbbbbbbbbbbb/EXAMPLE/EX_TX"
+    ],
+    "status": "verified",
+    "summary": {
+      "difference": "-123.45",
+      "new_total": "0.00",
+      "old_total": "123.45"
+    },
+    "unresolved": []
+  },
+  "candidate": {
+    "decision": "answer",
+    "difference": "-123.45",
+    "direction": "decrease",
+    "new_total": "0.00",
+    "old_total": "123.45",
+    "rows": [
+      1
+    ]
+  },
+  "context": {
+    "cohort": "controlled",
+    "metric": "net_obligations_v1",
+    "month": "2025-08",
+    "new": "20251002T000000Z-bbbbbbbbbbbb",
+    "old": "20251001T000000Z-aaaaaaaaaaaa",
+    "publication": "controlled-move"
+  },
+  "id": "dev10",
+  "inferences": 1,
+  "method": "B",
+  "outcome": "returned",
+  "question": "Which action left August and what was its effect?",
+  "report_digest": "29fa825c772ca62366e64220d1e4e32906daa8092deb0bd20a9339160312a612",
+  "seconds": 4.5223,
+  "source": "controlled",
+  "tokens_in": 338,
+  "tokens_out": 66
+}

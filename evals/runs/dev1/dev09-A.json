@@ -1,0 +1,125 @@
+{
+  "activity": [],
+  "answer": {
+    "changes": {
+      "aggregate_usd": "0.05",
+      "comparison_id": "d73e80c1ee66bd48ae23f15f1dc1f73cc7495a416cdcab9f98c2825be8c3a650",
+      "complete": true,
+      "filters": {
+        "cohort": "controlled",
+        "metric": "net_obligations_v1",
+        "month": "2025-09",
+        "new_run": "20251002T000000Z-bbbbbbbbbbbb",
+        "old_run": "20251001T000000Z-aaaaaaaaaaaa",
+        "publication": "synthetic"
+      },
+      "full_count": 1,
+      "observations": {
+        "20251001T000000Z-aaaaaaaaaaaa": {
+          "collection_ended_at": "2025-10-01T00:00:00+00:00",
+          "collection_started_at": "2025-10-01T00:00:00+00:00",
+          "contracts": 1,
+          "manifest_sha256": "20251001T000000Z-aaaaaaaaaaaa",
+          "response_window_ended_at": "2025-10-01T00:00:00+00:00",
+          "response_window_started_at": "2025-10-01T00:00:00+00:00",
+          "transactions": 1,
+          "warnings": 0
+        },
+        "20251002T000000Z-bbbbbbbbbbbb": {
+          "collection_ended_at": "2025-10-02T00:00:00+00:00",
+          "collection_started_at": "2025-10-02T00:00:00+00:00",
+          "contracts": 1,
+          "manifest_sha256": "20251002T000000Z-bbbbbbbbbbbb",
+          "response_window_ended_at": "2025-10-02T00:00:00+00:00",
+          "response_window_started_at": "2025-10-02T00:00:00+00:00",
+          "transactions": 1,
+          "warnings": 0
+        }
+      },
+      "records": [
+        {
+          "award_id": "EXAMPLE",
+          "contract": "EXAMPLE",
+          "contribution": "0.05",
+          "flags": [
+            "amount_changed"
+          ],
+          "new": {
+            "amount": "14.05",
+            "date": "2025-09-05",
+            "evidence": null,
+            "modification": "M1"
+          },
+          "new_contribution": "14.05",
+          "old": {
+            "amount": "14.00",
+            "date": "2025-09-05",
+            "evidence": {
+              "id": "20251001T000000Z-aaaaaaaaaaaa/EXAMPLE/EX_TX",
+              "observed_at": "2025-10-01T00:00:00+00:00",
+              "row": 1,
+              "sha256": "2f17b32d55e25f01fe8f4bc61190d80e1e63e39cded5518c6239435cf40de379",
+              "source": "data/raw/nasa_cohort/20251001T000000Z-aaaaaaaaaaaa/test.json"
+            },
+            "modification": "M1"
+          },
+          "old_contribution": "14.00",
+          "transaction_id": "EX_TX"
+        }
+      ],
+      "remainder_count": 0,
+      "remainder_usd": "0.00",
+      "summary": {
+        "difference": "0.05",
+        "explained": "0.05",
+        "month": "2025-09",
+        "new_records": 1,
+        "new_run": "20251002T000000Z-bbbbbbbbbbbb",
+        "new_total": "14.05",
+        "old_records": 1,
+        "old_run": "20251001T000000Z-aaaaaaaaaaaa",
+        "old_total": "14.00",
+        "residual": "0.00"
+      },
+      "truncated": false
+    },
+    "decision": "abstain",
+    "evidence_ids": [
+      "20251001T000000Z-aaaaaaaaaaaa/EXAMPLE/EX_TX"
+    ],
+    "status": "partial",
+    "summary": {
+      "difference": "0.05",
+      "explained": "0.05",
+      "month": "2025-09",
+      "new_records": 1,
+      "new_run": "20251002T000000Z-bbbbbbbbbbbb",
+      "new_total": "14.05",
+      "old_records": 1,
+      "old_run": "20251001T000000Z-aaaaaaaaaaaa",
+      "old_total": "14.00",
+      "residual": "0.00"
+    },
+    "unresolved": [
+      "Missing archive evidence"
+    ]
+  },
+  "context": {
+    "cohort": "controlled",
+    "metric": "net_obligations_v1",
+    "month": "2025-09",
+    "new": "20251002T000000Z-bbbbbbbbbbbb",
+    "old": "20251001T000000Z-aaaaaaaaaaaa",
+    "publication": "controlled-missing"
+  },
+  "id": "dev09",
+  "inferences": 0,
+  "method": "A",
+  "outcome": "returned",
+  "question": "Verify the change from both archived rows.",
+  "report_digest": "c0df0d740b3f83a34cb1dc53a04b5e87dbe124eb2b96f15aea0ca95979775adb",
+  "seconds": 0.0216,
+  "source": "controlled",
+  "tokens_in": 0,
+  "tokens_out": 0
+}

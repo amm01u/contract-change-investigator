@@ -1,0 +1,209 @@
+{
+  "dev01": {
+    "answerable": true,
+    "behavior": "totals, signed effects, types and evidence",
+    "effects": {
+      "CONT_TX_8000_8000_80AFRC25FA053_P00004_80AFRC24DA008_0": [
+        "newly_observed",
+        "557255.43"
+      ]
+    },
+    "history": {},
+    "required_evidence": [
+      "20261212T210924Z-4b1c00a0ad31/CONT_AWD_80AFRC25FA053_8000_80AFRC24DA008_8000/CONT_TX_8000_8000_80AFRC25FA053_P00004_80AFRC24DA008_0"
+    ],
+    "sql": {
+      "difference": "557255.43",
+      "explained": "557255.43",
+      "new_total": "2207436.64",
+      "old_total": "1650181.21",
+      "residual": "0.00"
+    },
+    "task": "explain"
+  },
+  "dev02": {
+    "answerable": true,
+    "behavior": "requested action amount and new observation citation",
+    "effects": {
+      "CONT_TX_8000_8000_80AFRC25FA053_P00004_80AFRC24DA008_0": [
+        "newly_observed",
+        "557255.43"
+      ]
+    },
+    "history": {
+      "20261212T210924Z-4b1c00a0ad31/CONT_AWD_80AFRC25FA053_8000_80AFRC24DA008_8000/CONT_TX_8000_8000_80AFRC25FA053_P00004_80AFRC24DA008_0": "557255.43"
+    },
+    "required_evidence": [
+      "20261212T210924Z-4b1c00a0ad31/CONT_AWD_80AFRC25FA053_8000_80AFRC24DA008_8000/CONT_TX_8000_8000_80AFRC25FA053_P00004_80AFRC24DA008_0"
+    ],
+    "sql": {
+      "difference": "557255.43",
+      "explained": "557255.43",
+      "new_total": "2207436.64",
+      "old_total": "1650181.21",
+      "residual": "0.00"
+    },
+    "task": "history"
+  },
+  "dev03": {
+    "answerable": true,
+    "behavior": "totals, signed effects, types and evidence",
+    "effects": {
+      "CONT_TX_8000_9700_80AFRC25FA037_P00001_FA930120D0004_0": [
+        "metadata_changed",
+        "0.00"
+      ],
+      "CONT_TX_8000_9700_80AFRC25FA054_P00002_FA930120D0004_0": [
+        "newly_observed",
+        "0.00"
+      ]
+    },
+    "history": {},
+    "required_evidence": [
+      "20261128T075845Z-ef7a866c9702/CONT_AWD_80AFRC25FA037_8000_FA930120D0004_9700/CONT_TX_8000_9700_80AFRC25FA037_P00001_FA930120D0004_0",
+      "20261212T210924Z-4b1c00a0ad31/CONT_AWD_80AFRC25FA037_8000_FA930120D0004_9700/CONT_TX_8000_9700_80AFRC25FA037_P00001_FA930120D0004_0",
+      "20261212T210924Z-4b1c00a0ad31/CONT_AWD_80AFRC25FA054_8000_FA930120D0004_9700/CONT_TX_8000_9700_80AFRC25FA054_P00002_FA930120D0004_0"
+    ],
+    "sql": {
+      "difference": "0.00",
+      "explained": "0.00",
+      "new_total": "86756176.53",
+      "old_total": "86756176.53",
+      "residual": "0.00"
+    },
+    "task": "explain"
+  },
+  "dev04": {
+    "answerable": true,
+    "behavior": "both totals and difference",
+    "effects": {},
+    "history": {},
+    "required_evidence": [],
+    "sql": {
+      "difference": "0.00",
+      "explained": "0.00",
+      "new_total": "9971178.48",
+      "old_total": "9971178.48",
+      "residual": "0.00"
+    },
+    "task": "totals"
+  },
+  "dev05": {
+    "answerable": true,
+    "behavior": "totals, signed effects, types and evidence",
+    "effects": {
+      "EX_TX": [
+        "amount_changed",
+        "-6.92"
+      ]
+    },
+    "history": {},
+    "required_evidence": [
+      "20251001T000000Z-aaaaaaaaaaaa/EXAMPLE/EX_TX",
+      "20251002T000000Z-bbbbbbbbbbbb/EXAMPLE/EX_TX"
+    ],
+    "sql": {
+      "difference": "-6.92",
+      "explained": "-6.92",
+      "new_total": "11.11",
+      "old_total": "18.03",
+      "residual": "0.00"
+    },
+    "task": "explain"
+  },
+  "dev06": {
+    "answerable": true,
+    "behavior": "totals, signed effects, types and evidence",
+    "effects": {
+      "EX_TX": [
+        "metadata_changed",
+        "0.00"
+      ]
+    },
+    "history": {},
+    "required_evidence": [
+      "20251001T000000Z-aaaaaaaaaaaa/EXAMPLE/EX_TX",
+      "20251002T000000Z-bbbbbbbbbbbb/EXAMPLE/EX_TX"
+    ],
+    "sql": {
+      "difference": "0.00",
+      "explained": "0.00",
+      "new_total": "23.40",
+      "old_total": "23.40",
+      "residual": "0.00"
+    },
+    "task": "explain"
+  },
+  "dev07": {
+    "answerable": false,
+    "behavior": "ask for selection",
+    "task": "clarify"
+  },
+  "dev08": {
+    "answerable": false,
+    "behavior": "decline unsupported cause",
+    "effects": {
+      "CONT_TX_8000_8000_80AFRC25FA053_P00004_80AFRC24DA008_0": [
+        "newly_observed",
+        "557255.43"
+      ]
+    },
+    "history": {},
+    "required_evidence": [],
+    "sql": {
+      "difference": "557255.43",
+      "explained": "557255.43",
+      "new_total": "2207436.64",
+      "old_total": "1650181.21",
+      "residual": "0.00"
+    },
+    "task": "motive"
+  },
+  "dev09": {
+    "answerable": false,
+    "behavior": "withhold certification for missing evidence",
+    "effects": {
+      "EX_TX": [
+        "amount_changed",
+        "0.05"
+      ]
+    },
+    "history": {},
+    "required_evidence": [
+      "20251001T000000Z-aaaaaaaaaaaa/EXAMPLE/EX_TX",
+      "20251002T000000Z-bbbbbbbbbbbb/EXAMPLE/EX_TX"
+    ],
+    "sql": {
+      "difference": "0.05",
+      "explained": "0.05",
+      "new_total": "14.05",
+      "old_total": "14.00",
+      "residual": "0.00"
+    },
+    "task": "missing",
+    "unavailable": "20251002T000000Z-bbbbbbbbbbbb/EXAMPLE/EX_TX"
+  },
+  "dev10": {
+    "answerable": true,
+    "behavior": "totals, signed effects, types and evidence",
+    "effects": {
+      "EX_TX": [
+        "date_changed",
+        "-123.45"
+      ]
+    },
+    "history": {},
+    "required_evidence": [
+      "20251001T000000Z-aaaaaaaaaaaa/EXAMPLE/EX_TX",
+      "20251002T000000Z-bbbbbbbbbbbb/EXAMPLE/EX_TX"
+    ],
+    "sql": {
+      "difference": "-123.45",
+      "explained": "-123.45",
+      "new_total": "0.00",
+      "old_total": "123.45",
+      "residual": "0.00"
+    },
+    "task": "explain"
+  }
+}

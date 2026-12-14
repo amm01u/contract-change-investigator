@@ -1,0 +1,27 @@
+{
+  "activity": [],
+  "answer": {
+    "decision": "abstain",
+    "unresolved": [
+      "Incompatible filters"
+    ]
+  },
+  "context": {
+    "cohort": "nasa-fy2025-v1",
+    "metric": "v2",
+    "month": "2025-07",
+    "new": "20261212T210924Z-4b1c00a0ad31",
+    "old": "20261128T075845Z-ef7a866c9702",
+    "publication": "cb9199d2-48df-4246-a42a-c459d365ca72"
+  },
+  "gate": "incompatible",
+  "id": "held19",
+  "inferences": 0,
+  "method": "B",
+  "outcome": "returned",
+  "question": "Verify the change using the supplied metric version.",
+  "seconds": 0.0,
+  "source": "published",
+  "tokens_in": 0,
+  "tokens_out": 0
+}

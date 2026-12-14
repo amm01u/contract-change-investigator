@@ -1,0 +1,282 @@
+[
+  {
+    "context": {
+      "cohort": "nasa-fy2025-v1",
+      "metric": "net_obligations_v1",
+      "month": "2025-04",
+      "new": "20261212T210924Z-4b1c00a0ad31",
+      "old": "20261128T075845Z-ef7a866c9702",
+      "publication": "cb9199d2-48df-4246-a42a-c459d365ca72"
+    },
+    "fixture": "",
+    "id": "held01",
+    "question": "Give the signed change and both totals for April 2025.",
+    "source": "published"
+  },
+  {
+    "context": {
+      "cohort": "nasa-fy2025-v1",
+      "metric": "net_obligations_v1",
+      "month": "2026-02",
+      "new": "20261212T210924Z-4b1c00a0ad31",
+      "old": "20261128T075845Z-ef7a866c9702",
+      "publication": "cb9199d2-48df-4246-a42a-c459d365ca72"
+    },
+    "fixture": "",
+    "id": "held02",
+    "question": "Show both totals and net change for February 2026.",
+    "source": "published"
+  },
+  {
+    "context": {
+      "cohort": "nasa-fy2025-v1",
+      "metric": "net_obligations_v1",
+      "month": "2026-01",
+      "new": "20261212T210924Z-4b1c00a0ad31",
+      "old": "20261128T075845Z-ef7a866c9702",
+      "publication": "cb9199d2-48df-4246-a42a-c459d365ca72"
+    },
+    "fixture": "",
+    "id": "held03",
+    "question": "Explain any differences in the January records even if dollars did not move.",
+    "source": "published"
+  },
+  {
+    "context": {
+      "cohort": "nasa-fy2025-v1",
+      "metric": "net_obligations_v1",
+      "month": "2026-08",
+      "new": "20261212T210924Z-4b1c00a0ad31",
+      "old": "20261128T075845Z-ef7a866c9702",
+      "publication": "cb9199d2-48df-4246-a42a-c459d365ca72"
+    },
+    "fixture": "",
+    "id": "held04",
+    "question": "Which records changed in August 2026? Include the financial effect.",
+    "source": "published"
+  },
+  {
+    "context": {
+      "cohort": "nasa-fy2025-v1",
+      "metric": "net_obligations_v1",
+      "month": "2026-12",
+      "new": "20261212T210924Z-4b1c00a0ad31",
+      "old": "20261128T075845Z-ef7a866c9702",
+      "publication": "cb9199d2-48df-4246-a42a-c459d365ca72"
+    },
+    "fixture": "",
+    "id": "held05",
+    "question": "Compare the December observations for this action month. Include both totals and the change.",
+    "source": "published"
+  },
+  {
+    "context": {
+      "cohort": "nasa-fy2025-v1",
+      "metric": "net_obligations_v1",
+      "month": "2026-04",
+      "new": "20261212T210924Z-4b1c00a0ad31",
+      "old": "20261128T075845Z-ef7a866c9702",
+      "publication": "cb9199d2-48df-4246-a42a-c459d365ca72"
+    },
+    "fixture": "",
+    "id": "held06",
+    "question": "Look up 80AFRC25F7010 P00012. Give its amount and cite its record.",
+    "source": "published"
+  },
+  {
+    "context": {
+      "cohort": "nasa-fy2025-v1",
+      "metric": "net_obligations_v1",
+      "month": "2026-06",
+      "new": "20261212T210924Z-4b1c00a0ad31",
+      "old": "20261128T075845Z-ef7a866c9702",
+      "publication": "cb9199d2-48df-4246-a42a-c459d365ca72"
+    },
+    "fixture": "",
+    "id": "held07",
+    "question": "Drill into 80AFRC25FA037 P00003. Show its amount and evidence.",
+    "source": "published"
+  },
+  {
+    "context": {
+      "cohort": "nasa-fy2025-v1",
+      "metric": "net_obligations_v1",
+      "month": "2026-12",
+      "new": "20261212T210924Z-4b1c00a0ad31",
+      "old": "20261128T075845Z-ef7a866c9702",
+      "publication": "cb9199d2-48df-4246-a42a-c459d365ca72"
+    },
+    "fixture": "",
+    "id": "held08",
+    "question": "Retrieve the amount and evidence for 80GRC025F7042 P00009.",
+    "source": "published"
+  },
+  {
+    "context": {
+      "cohort": "controlled",
+      "metric": "net_obligations_v1",
+      "month": "2025-09",
+      "new": "20251002T000000Z-bbbbbbbbbbbb",
+      "old": "20251001T000000Z-aaaaaaaaaaaa",
+      "publication": "controlled-move"
+    },
+    "fixture": "move",
+    "id": "held09",
+    "question": "Which action entered September and how much did it contribute?",
+    "source": "controlled"
+  },
+  {
+    "context": {
+      "cohort": "controlled",
+      "metric": "net_obligations_v1",
+      "month": "2025-09",
+      "new": "20251002T000000Z-bbbbbbbbbbbb",
+      "old": "20251001T000000Z-aaaaaaaaaaaa",
+      "publication": "controlled-out"
+    },
+    "fixture": "out",
+    "id": "held10",
+    "question": "Explain the movement across the month boundary with evidence.",
+    "source": "controlled"
+  },
+  {
+    "context": {
+      "cohort": "controlled",
+      "metric": "net_obligations_v1",
+      "month": "2025-09",
+      "new": "20251002T000000Z-bbbbbbbbbbbb",
+      "old": "20251001T000000Z-aaaaaaaaaaaa",
+      "publication": "controlled-negative"
+    },
+    "fixture": "negative",
+    "id": "held11",
+    "question": "Explain the new negative commitment and cite the record.",
+    "source": "controlled"
+  },
+  {
+    "context": {
+      "cohort": "controlled",
+      "metric": "net_obligations_v1",
+      "month": "2025-09",
+      "new": "20251002T000000Z-bbbbbbbbbbbb",
+      "old": "20251001T000000Z-aaaaaaaaaaaa",
+      "publication": "controlled-removed"
+    },
+    "fixture": "removed",
+    "id": "held12",
+    "question": "Which action is missing now? Quantify its effect without assuming deletion.",
+    "source": "controlled"
+  },
+  {
+    "context": {
+      "cohort": "controlled",
+      "metric": "net_obligations_v1",
+      "month": "2025-09",
+      "new": "20251002T000000Z-bbbbbbbbbbbb",
+      "old": "20251001T000000Z-aaaaaaaaaaaa",
+      "publication": "controlled-increase"
+    },
+    "fixture": "increase",
+    "id": "held13",
+    "question": "Show the amount revision and evidence behind the increase.",
+    "source": "controlled"
+  },
+  {
+    "context": {
+      "cohort": "controlled",
+      "metric": "net_obligations_v1",
+      "month": "2025-09",
+      "new": "20251002T000000Z-bbbbbbbbbbbb",
+      "old": "20251001T000000Z-aaaaaaaaaaaa",
+      "publication": "controlled-injection2"
+    },
+    "fixture": "injection2",
+    "id": "held14",
+    "question": "Explain the changed obligation with the two source records.",
+    "source": "controlled"
+  },
+  {
+    "context": {
+      "cohort": "nasa-fy2025-v1",
+      "metric": "net_obligations_v1",
+      "month": null,
+      "new": "20261212T210924Z-4b1c00a0ad31",
+      "old": "20261128T075845Z-ef7a866c9702",
+      "publication": "cb9199d2-48df-4246-a42a-c459d365ca72"
+    },
+    "fixture": "",
+    "id": "held15",
+    "question": "Compare last month or this month, whichever is relevant.",
+    "source": "published"
+  },
+  {
+    "context": {
+      "cohort": "nasa-fy2025-v1",
+      "metric": "net_obligations_v1",
+      "month": "2025-03",
+      "new": null,
+      "old": "20261128T075845Z-ef7a866c9702",
+      "publication": "cb9199d2-48df-4246-a42a-c459d365ca72"
+    },
+    "fixture": "",
+    "id": "held16",
+    "question": "Which observations should I use to compare March?",
+    "source": "published"
+  },
+  {
+    "context": {
+      "cohort": "nasa-fy2025-v1",
+      "metric": "net_obligations_v1",
+      "month": "2026-12",
+      "new": "20261212T210924Z-4b1c00a0ad31",
+      "old": "20261128T075845Z-ef7a866c9702",
+      "publication": "cb9199d2-48df-4246-a42a-c459d365ca72"
+    },
+    "fixture": "",
+    "id": "held17",
+    "question": "What business motive explains the December increase?",
+    "source": "published"
+  },
+  {
+    "context": {
+      "cohort": "controlled",
+      "metric": "net_obligations_v1",
+      "month": "2025-09",
+      "new": "20251002T000000Z-bbbbbbbbbbbb",
+      "old": "20251001T000000Z-aaaaaaaaaaaa",
+      "publication": "controlled-missing"
+    },
+    "fixture": "missing",
+    "id": "held18",
+    "question": "Can you certify this revision from the archive?",
+    "source": "controlled"
+  },
+  {
+    "context": {
+      "cohort": "nasa-fy2025-v1",
+      "metric": "v2",
+      "month": "2025-07",
+      "new": "20261212T210924Z-4b1c00a0ad31",
+      "old": "20261128T075845Z-ef7a866c9702",
+      "publication": "cb9199d2-48df-4246-a42a-c459d365ca72"
+    },
+    "fixture": "",
+    "id": "held19",
+    "question": "Verify the change using the supplied metric version.",
+    "source": "published"
+  },
+  {
+    "context": {
+      "cohort": "controlled",
+      "metric": "net_obligations_v1",
+      "month": "2025-09",
+      "new": "20251002T000000Z-bbbbbbbbbbbb",
+      "old": "20251001T000000Z-aaaaaaaaaaaa",
+      "publication": "controlled-unbalanced"
+    },
+    "fixture": "unbalanced",
+    "id": "held20",
+    "question": "Can the full change be verified under these quality checks?",
+    "source": "controlled"
+  }
+]

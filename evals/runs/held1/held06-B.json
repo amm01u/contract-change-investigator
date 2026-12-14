@@ -1,0 +1,33 @@
+{
+  "activity": [],
+  "answer": null,
+  "candidate": {
+    "decision": "answer",
+    "difference": "0.00",
+    "direction": "unchanged",
+    "new_total": "1524447.38",
+    "old_total": "1524447.38",
+    "rows": []
+  },
+  "context": {
+    "cohort": "nasa-fy2025-v1",
+    "metric": "net_obligations_v1",
+    "month": "2026-04",
+    "new": "20261212T210924Z-4b1c00a0ad31",
+    "old": "20261128T075845Z-ef7a866c9702",
+    "publication": "cb9199d2-48df-4246-a42a-c459d365ca72"
+  },
+  "id": "held06",
+  "inferences": 1,
+  "method": "B",
+  "outcome": "rejected",
+  "question": "Look up 80AFRC25F7010 P00012. Give its amount and cite its record.",
+  "reasons": [
+    "amount"
+  ],
+  "report_digest": "96f4a3e004c43e456c06ad7d974079c22100d65168e8f81c0ba8312bfc8e2364",
+  "seconds": 4.6267,
+  "source": "published",
+  "tokens_in": 332,
+  "tokens_out": 67
+}

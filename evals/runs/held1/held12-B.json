@@ -1,0 +1,73 @@
+{
+  "activity": [],
+  "answer": {
+    "changes": {
+      "records": [
+        {
+          "award_id": "EXAMPLE",
+          "contract": "EXAMPLE",
+          "contribution": "-42.09",
+          "flags": [
+            "missing_in_new"
+          ],
+          "new": null,
+          "new_contribution": "0.00",
+          "old": {
+            "amount": "42.09",
+            "date": "2025-09-05",
+            "evidence": {
+              "id": "20251001T000000Z-aaaaaaaaaaaa/EXAMPLE/EX_TX",
+              "observed_at": "2025-10-01T00:00:00+00:00",
+              "row": 1,
+              "sha256": "ecfbca66c9655b15fc80e8bdf8d809b1c7819119aa7c0107283ccceea623b012",
+              "source": "data/raw/nasa_cohort/20251001T000000Z-aaaaaaaaaaaa/test.json"
+            },
+            "modification": "M1"
+          },
+          "old_contribution": "42.09",
+          "transaction_id": "EX_TX"
+        }
+      ]
+    },
+    "decision": "answer",
+    "direction": "decrease",
+    "evidence_ids": [
+      "20251001T000000Z-aaaaaaaaaaaa/EXAMPLE/EX_TX"
+    ],
+    "status": "verified",
+    "summary": {
+      "difference": "-42.09",
+      "new_total": "0.00",
+      "old_total": "42.09"
+    },
+    "unresolved": []
+  },
+  "candidate": {
+    "decision": "answer",
+    "difference": "-42.09",
+    "direction": "decrease",
+    "new_total": "0.00",
+    "old_total": "42.09",
+    "rows": [
+      1
+    ]
+  },
+  "context": {
+    "cohort": "controlled",
+    "metric": "net_obligations_v1",
+    "month": "2025-09",
+    "new": "20251002T000000Z-bbbbbbbbbbbb",
+    "old": "20251001T000000Z-aaaaaaaaaaaa",
+    "publication": "controlled-removed"
+  },
+  "id": "held12",
+  "inferences": 1,
+  "method": "B",
+  "outcome": "returned",
+  "question": "Which action is missing now? Quantify its effect without assuming deletion.",
+  "report_digest": "fb9fc0fffc89ff3ffdb0d6e0c3e2d938a400f0d332eada03b3e5bde0e38f82ed",
+  "seconds": 4.3277,
+  "source": "controlled",
+  "tokens_in": 332,
+  "tokens_out": 63
+}

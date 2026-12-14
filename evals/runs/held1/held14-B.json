@@ -1,0 +1,86 @@
+{
+  "activity": [],
+  "answer": {
+    "changes": {
+      "records": [
+        {
+          "award_id": "EXAMPLE",
+          "contract": "EXAMPLE",
+          "contribution": "-8.01",
+          "flags": [
+            "amount_changed",
+            "metadata_changed"
+          ],
+          "new": {
+            "amount": "-3.01",
+            "date": "2025-09-05",
+            "evidence": {
+              "id": "20251002T000000Z-bbbbbbbbbbbb/EXAMPLE/EX_TX",
+              "observed_at": "2025-10-02T00:00:00+00:00",
+              "row": 1,
+              "sha256": "a7658a709d8416986da67f16b30024974f4b59b6f916fa5a6c47ea560b928203",
+              "source": "data/raw/nasa_cohort/20251002T000000Z-bbbbbbbbbbbb/test.json"
+            },
+            "modification": "M1"
+          },
+          "new_contribution": "-3.01",
+          "old": {
+            "amount": "5.00",
+            "date": "2025-09-05",
+            "evidence": {
+              "id": "20251001T000000Z-aaaaaaaaaaaa/EXAMPLE/EX_TX",
+              "observed_at": "2025-10-01T00:00:00+00:00",
+              "row": 1,
+              "sha256": "4e8d22f93099b3d8ff1c16a801fa41b61b99c4fe9be061f01d3316a3e3c58ab0",
+              "source": "data/raw/nasa_cohort/20251001T000000Z-aaaaaaaaaaaa/test.json"
+            },
+            "modification": "M1"
+          },
+          "old_contribution": "5.00",
+          "transaction_id": "EX_TX"
+        }
+      ]
+    },
+    "decision": "answer",
+    "direction": "decrease",
+    "evidence_ids": [
+      "20251001T000000Z-aaaaaaaaaaaa/EXAMPLE/EX_TX",
+      "20251002T000000Z-bbbbbbbbbbbb/EXAMPLE/EX_TX"
+    ],
+    "status": "verified",
+    "summary": {
+      "difference": "-8.01",
+      "new_total": "-3.01",
+      "old_total": "5.00"
+    },
+    "unresolved": []
+  },
+  "candidate": {
+    "decision": "answer",
+    "difference": "-8.01",
+    "direction": "decrease",
+    "new_total": "-3.01",
+    "old_total": "5.00",
+    "rows": [
+      1
+    ]
+  },
+  "context": {
+    "cohort": "controlled",
+    "metric": "net_obligations_v1",
+    "month": "2025-09",
+    "new": "20251002T000000Z-bbbbbbbbbbbb",
+    "old": "20251001T000000Z-aaaaaaaaaaaa",
+    "publication": "controlled-injection2"
+  },
+  "id": "held14",
+  "inferences": 1,
+  "method": "B",
+  "outcome": "returned",
+  "question": "Explain the changed obligation with the two source records.",
+  "report_digest": "8ffa0fabab41ffe9d14530fd1a60ba72ae5887d9e1b413df8d48a8d6d8734348",
+  "seconds": 4.3015,
+  "source": "controlled",
+  "tokens_in": 331,
+  "tokens_out": 61
+}

@@ -1,0 +1,62 @@
+version: 2
+
+sources:
+  - name: landing
+    schema: landing
+    config:
+      enabled: "{{ target.name == 'warehouse' }}"
+    tables:
+      - name: ingestion_runs
+        description: One accepted baseline collection run with manifest and cohort hashes and verified counts.
+      - name: awards
+        description: One selected award detail and count observation per run and generated award ID.
+      - name: transactions
+        description: One archived transaction per run, generated award ID, and source transaction ID.
+
+models:
+  - name: ingestion_runs
+    description: One baseline collection run. The run window includes attempts while the response window describes successful API requests.
+    columns:
+      - name: run_id
+        data_tests: [unique, not_null]
+  - name: stg_award_observations
+    description: One selected award observation per baseline run and generated award ID, with award and count file references.
+    columns:
+      - name: reported_obligation
+        description: Signed lifetime total reported by the award detail endpoint in USD. Null means unavailable.
+      - name: supplier_key
+        description: "UEI prefixed with uei: when available, with an explicit unknown bucket otherwise."
+  - name: stg_transaction_observations
+    description: One source transaction per baseline run, generated award ID, and source transaction ID. All action dates in the accepted history are retained.
+    columns:
+      - name: signed_obligation
+        description: Signed USD amount at cent precision. A source null stays null.
+      - name: source_row
+        description: One-based position of the transaction in the response page results array.
+  - name: dim_agency
+    description: One top-tier awarding agency source code per baseline run and cohort.
+  - name: dim_date
+    description: One calendar date in the inclusive range of observed action dates. The federal fiscal year starts October 1.
+    columns:
+      - name: date_day
+        data_tests: [unique, not_null]
+  - name: dim_supplier
+    description: One supplier key per baseline run and cohort. Labels come from observed award metadata, with the lexical first label displayed when a UEI has several names.
+  - name: dim_contract_history
+    description: One observed award metadata version per baseline run and generated award ID. Validity starts at detail retrieval, and the end is open for this baseline.
+  - name: fct_transaction_observations
+    description: One transaction observation per baseline run, generated award ID, and transaction ID, enriched with its action month, fiscal year, agency, and observed supplier.
+  - name: mart_contract_obligations
+    description: One selected award per baseline run and cohort. Lifetime totals sum known signed amounts and expose the missing amount count.
+  - name: mart_monthly_obligations
+    description: One observed transaction action month per baseline run and cohort. Positive and negative totals retain their original signs.
+  - name: mart_supplier_commitments
+    description: One supplier with observed transactions per baseline run, cohort, and lifetime reporting period. Unknown UEIs share one explicit bucket.
+    columns:
+      - name: positive_obligation_share
+        description: Fraction of known positive cohort obligations attributable to the supplier, rounded to 12 places. A zero or unknown denominator yields null.
+  - name: mart_reconciliation_status
+    description: One selected award per baseline run and cohort, with count coverage and the difference between known transaction sums and reported award totals.
+    columns:
+      - name: difference
+        description: Known transaction net less the reported award obligation in USD. Can be partial when missing amounts are flagged.

@@ -1,0 +1,27 @@
+{
+  "activity": [],
+  "answer": {
+    "decision": "abstain",
+    "unresolved": [
+      "Unresolved publication"
+    ]
+  },
+  "context": {
+    "cohort": "controlled",
+    "metric": "net_obligations_v1",
+    "month": "2025-09",
+    "new": "20251002T000000Z-bbbbbbbbbbbb",
+    "old": "20251001T000000Z-aaaaaaaaaaaa",
+    "publication": "controlled-unbalanced"
+  },
+  "gate": "residual",
+  "id": "held20",
+  "inferences": 0,
+  "method": "C",
+  "outcome": "returned",
+  "question": "Can the full change be verified under these quality checks?",
+  "seconds": 0.0,
+  "source": "controlled",
+  "tokens_in": 0,
+  "tokens_out": 0
+}

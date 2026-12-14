@@ -1,0 +1,73 @@
+{
+  "activity": [],
+  "answer": {
+    "changes": {
+      "records": [
+        {
+          "award_id": "EXAMPLE",
+          "contract": "EXAMPLE",
+          "contribution": "-16.51",
+          "flags": [
+            "newly_observed"
+          ],
+          "new": {
+            "amount": "-16.51",
+            "date": "2025-09-05",
+            "evidence": {
+              "id": "20251002T000000Z-bbbbbbbbbbbb/EXAMPLE/EX_TX",
+              "observed_at": "2025-10-02T00:00:00+00:00",
+              "row": 1,
+              "sha256": "96a4d83a75cd413336bda349744f62b559e30f5484c10343aab1d5d7270459b5",
+              "source": "data/raw/nasa_cohort/20251002T000000Z-bbbbbbbbbbbb/test.json"
+            },
+            "modification": "M1"
+          },
+          "new_contribution": "-16.51",
+          "old": null,
+          "old_contribution": "0.00",
+          "transaction_id": "EX_TX"
+        }
+      ]
+    },
+    "decision": "answer",
+    "direction": "decrease",
+    "evidence_ids": [
+      "20251002T000000Z-bbbbbbbbbbbb/EXAMPLE/EX_TX"
+    ],
+    "status": "verified",
+    "summary": {
+      "difference": "-16.51",
+      "new_total": "-16.51",
+      "old_total": "0.00"
+    },
+    "unresolved": []
+  },
+  "candidate": {
+    "decision": "answer",
+    "difference": "-16.51",
+    "direction": "decrease",
+    "new_total": "-16.51",
+    "old_total": "0.00",
+    "rows": [
+      1
+    ]
+  },
+  "context": {
+    "cohort": "controlled",
+    "metric": "net_obligations_v1",
+    "month": "2025-09",
+    "new": "20251002T000000Z-bbbbbbbbbbbb",
+    "old": "20251001T000000Z-aaaaaaaaaaaa",
+    "publication": "controlled-negative"
+  },
+  "id": "held11",
+  "inferences": 1,
+  "method": "B",
+  "outcome": "returned",
+  "question": "Explain the new negative commitment and cite the record.",
+  "report_digest": "08c6eee9dc2cc2ef91d18ab4e3e98ee692014ccfe971e6834bae3290debf3d6d",
+  "seconds": 4.3395,
+  "source": "controlled",
+  "tokens_in": 332,
+  "tokens_out": 65
+}

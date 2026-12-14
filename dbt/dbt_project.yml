@@ -1,0 +1,19 @@
+name: contract_change_investigator
+version: '0.1.0'
+config-version: 2
+profile: contract_change_investigator
+model-paths: ['models']
+test-paths: ['tests']
+
+models:
+  contract_change_investigator:
+    warehouse:
+      +enabled: "{{ target.name == 'warehouse' }}"
+
+data_tests:
+  contract_change_investigator:
+    warehouse:
+      +enabled: "{{ target.name == 'warehouse' }}"
+
+flags:
+  send_anonymous_usage_stats: false

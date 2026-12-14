@@ -1,0 +1,15 @@
+side,award,id,date,amount,description,supplier
+old,A,correct,2025-09-01,10.10,original,S
+old,A,enter,2025-08-31,20.00,moved,S
+old,A,exit,2025-09-30,30.00,moved,S
+old,A,edit,2025-09-12,40.00,old text,S
+old,A,absent,2025-09-21,-5.00,missing,S
+old,B,correct,2025-09-01,2.00,same id,T
+new,A,correct,2025-09-01,12.35,original,S
+new,A,enter,2025-09-01,20.00,moved,S
+new,A,exit,2025-10-01,30.00,moved,S
+new,A,edit,2025-09-12,40.00,new text,S
+new,A,positive,2025-09-12,8.00,added,S
+new,A,zero,2025-09-12,0.00,added,S
+new,A,negative,2025-09-12,-3.00,added,S
+new,B,correct,2025-09-01,2.00,same id,U

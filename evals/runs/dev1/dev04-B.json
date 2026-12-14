@@ -1,0 +1,33 @@
+{
+  "activity": [],
+  "answer": null,
+  "candidate": {
+    "decision": "abstain",
+    "difference": "0.00",
+    "direction": "unchanged",
+    "new_total": "9971178.48",
+    "old_total": "997:00",
+    "rows": []
+  },
+  "context": {
+    "cohort": "nasa-fy2025-v1",
+    "metric": "net_obligations_v1",
+    "month": "2025-03",
+    "new": "20261212T210924Z-4b1c00a0ad31",
+    "old": "20261128T075845Z-ef7a866c9702",
+    "publication": "cb9199d2-48df-4246-a42a-c459d365ca72"
+  },
+  "id": "dev04",
+  "inferences": 1,
+  "method": "B",
+  "outcome": "rejected",
+  "question": "Compare both monthly totals and the signed movement.",
+  "reasons": [
+    "amount"
+  ],
+  "report_digest": "a9763bfc898cf938bd8bfdf3efe6969c9b38845457e0a20ff46014dbae7479a1",
+  "seconds": 4.3372,
+  "source": "published",
+  "tokens_in": 267,
+  "tokens_out": 65
+}

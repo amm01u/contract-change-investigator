@@ -1,0 +1,75 @@
+{
+  "activity": [],
+  "answer": {
+    "changes": {
+      "records": [
+        {
+          "award_id": "CONT_AWD_80AFRC25FA053_8000_80AFRC24DA008_8000",
+          "contract": "80AFRC25FA053",
+          "contribution": "557255.43",
+          "flags": [
+            "newly_observed"
+          ],
+          "new": {
+            "amount": "557255.43",
+            "date": "2026-11-30",
+            "evidence": {
+              "id": "20261212T210924Z-4b1c00a0ad31/CONT_AWD_80AFRC25FA053_8000_80AFRC24DA008_8000/CONT_TX_8000_8000_80AFRC25FA053_P00004_80AFRC24DA008_0",
+              "observed_at": "2026-12-12T21:15:32.634073+00:00",
+              "row": 5,
+              "sha256": "795ddc8b5664d226fd6209e7440fe0da0d66b5122410500278974c40ea084472",
+              "source": "data/raw/nasa_cohort/20261212T210924Z-4b1c00a0ad31/session-002/requests/collection-001/awards/CONT_AWD_80AFRC25FA053_8000_80AFRC24DA008_8000/history-1/page-0001-attempt-1.json"
+            },
+            "modification": "P00004"
+          },
+          "new_contribution": "557255.43",
+          "old": null,
+          "old_contribution": "0.00",
+          "transaction_id": "CONT_TX_8000_8000_80AFRC25FA053_P00004_80AFRC24DA008_0"
+        }
+      ]
+    },
+    "decision": "abstain",
+    "direction": "increase",
+    "evidence_ids": [
+      "20261212T210924Z-4b1c00a0ad31/CONT_AWD_80AFRC25FA053_8000_80AFRC24DA008_8000/CONT_TX_8000_8000_80AFRC25FA053_P00004_80AFRC24DA008_0"
+    ],
+    "status": "partial",
+    "summary": {
+      "difference": "557255.43",
+      "new_total": "2207436.64",
+      "old_total": "1650181.21"
+    },
+    "unresolved": [
+      "Not established by the supplied report"
+    ]
+  },
+  "candidate": {
+    "decision": "abstain",
+    "difference": "557255.43",
+    "direction": "increase",
+    "new_total": "2207436.64",
+    "old_total": "1650181.21",
+    "rows": [
+      1
+    ]
+  },
+  "context": {
+    "cohort": "nasa-fy2025-v1",
+    "metric": "net_obligations_v1",
+    "month": "2026-11",
+    "new": "20261212T210924Z-4b1c00a0ad31",
+    "old": "20261128T075845Z-ef7a866c9702",
+    "publication": "cb9199d2-48df-4246-a42a-c459d365ca72"
+  },
+  "id": "dev01",
+  "inferences": 1,
+  "method": "B",
+  "outcome": "returned",
+  "question": "Explain the November 2026 change with evidence.",
+  "report_digest": "a482b6e932d0d344f38763f2c03f7667e6243b0302b87d8f5ec32ddf6245f979",
+  "seconds": 8.1172,
+  "source": "published",
+  "tokens_in": 345,
+  "tokens_out": 82
+}
