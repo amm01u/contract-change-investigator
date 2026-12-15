@@ -8,13 +8,33 @@ on:
 permissions:
   contents: read
 
+env:
+  DBT_SEND_ANONYMOUS_USAGE_STATS: "false"
+  DAGSTER_DISABLE_TELEMETRY: "1"
+
 jobs:
-  sample:
+  lint:
+    name: Lint and pre-commit
     runs-on: ubuntu-latest
     timeout-minutes: 15
-    env:
-      DBT_SEND_ANONYMOUS_USAGE_STATS: "false"
-      DAGSTER_DISABLE_TELEMETRY: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install development dependencies
+        run: |
+          python -m pip install -r requirements-dev.txt
+          python -m pip check
+      - name: Run all hooks including Ruff and SQLFluff
+        run: pre-commit run --all-files --show-diff-on-failure
+
+  sample:
+    name: Offline data validation
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:

@@ -1,0 +1,36 @@
+repos:
+  - repo: local
+    hooks:
+      - id: ruff
+        name: Ruff
+        language: system
+        entry: ruff check --force-exclude
+        types: [python]
+      - id: sqlfluff
+        name: SQLFluff (DuckDB and dbt)
+        language: system
+        entry: python -m scripts.lint_sql
+        files: '^(dbt/|src/warehouse/|scripts/lint_sql\.py$|\.sqlfluff$)'
+        pass_filenames: false
+      - id: check-yaml
+        name: Check YAML
+        language: system
+        entry: check-yaml
+        types: [yaml]
+      - id: trailing-whitespace
+        name: Trim trailing whitespace
+        language: system
+        entry: trailing-whitespace-fixer
+        types: [text]
+        exclude: '^evals/runs/'
+      - id: end-of-file-fixer
+        name: Check final newline
+        language: system
+        entry: end-of-file-fixer
+        types: [text]
+        exclude: '^evals/runs/'
+      - id: detect-private-key
+        name: Detect private keys
+        language: system
+        entry: detect-private-key
+        types: [text]

@@ -118,3 +118,7 @@ One local comparison used 10 development questions and 20 held-out questions, in
 Fixed SQL was much faster and matched the agent on every shared task. The agent found one modification outside the fixed report and missed another. Three partial answers fulfilled narrower requests. The summarizer copied amounts incorrectly three times and tried to certify missing evidence once. Validation withheld all four outputs. Rejection does not count as model correctness. The agent's dollar amounts come from SQL.
 
 This single, small, correlated test set cannot establish statistical superiority or general reliability. Four cases stopped at shared application checks. The selection of contracts, non-atomic API windows and abbreviated public extract also limit interpretation. See the [evaluation protocol and limitations](docs/milestone-9.md), [portfolio description and résumé bullets](docs/portfolio.md) and [project plan](Contract_Change_Investigator_Project_Plan.md).
+
+## Development checks
+
+See [CI quality checks](docs/ci-quality.md) for development dependencies, local hook installation, verification results and the two required GitHub checks.
