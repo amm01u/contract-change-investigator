@@ -1,0 +1,17 @@
+[sqlfluff]
+dialect = duckdb
+ignore_templated_areas = False
+templater = dbt
+rules = AL03, AL04, AL05, AL08, AM06, CV01, CV02, CV03, CV04, CV05, ST03
+large_file_skip_byte_limit = 0
+
+[sqlfluff:templater:dbt]
+project_dir = dbt
+target = warehouse
+dbt_skip_compilation_error = False
+
+# The frozen comparison uses prior as a DuckDB struct. Quote only this
+# qualifier during lint so SQLFluff doesn't read it as unary PRIOR.
+[sqlfluff:templater:placeholder]
+param_regex = \b(?P<param_name>prior)(?=\.)
+prior = "prior"
